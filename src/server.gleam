@@ -30,7 +30,6 @@ pub fn route_request(raw_url: String) -> #(Int, String, String) {
     raw_url
     |> strip_query
     |> normalize_path
-
   case is_safe_path(clean_path) {
     False -> #(403, "text/plain; charset=utf-8", "Forbidden")
     True -> {
