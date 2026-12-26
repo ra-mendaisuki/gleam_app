@@ -1,0 +1,11 @@
+{
+  "name": "starlight-pipeworks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starlight Pipeworks (星光のパイプライン工房) — Pure Functional Optical Synth & Constellation Puzzle built in Gleam 1.19",
+  "scripts": {
+    "build": ".\\.tools\\gleam.exe build",
+    "test": ".\\.tools\\gleam.exe test",
+    "start": ".\\.tools\\gleam.exe run -m server"
+  }
+}
